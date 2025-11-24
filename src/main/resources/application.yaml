@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: springRev
+  datasource:
+    url: jdbc:mysql://localhost:3306/securityTest
+    username: root
+    password: 9643@Hexaview
